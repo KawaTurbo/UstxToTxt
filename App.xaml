@@ -1,8 +1,8 @@
-﻿<Application x:Class="ustx2txt_C_.App"
+﻿<Application x:Class="UstxToTxt.App"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:ustx2txt_C_"
-             StartupUri="MainWindow.xaml">
+             xmlns:local="clr-namespace:UstxToTxt"
+             StartupUri="Views/MainWindow.xaml">
     <Application.Resources>
          
     </Application.Resources>
